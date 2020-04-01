@@ -7,10 +7,10 @@
 4. 本ソフトの他にHASP dongle driverというソフトも同時にインストールされる。dongleキーを認証するためのようだ。  
   
 #### インストール時の留意事項  
-1. 管理者権限（administrator license）:shield:でインストールを実行すること  
-1. PCはWindows7以上のOSであること  
-1. ストレージの空容量は1GB以上が望ましい  
-1. 一旦インストールしたら、インストール先のディレクトリはなるべく変えない方がよいらしい  
+- 管理者権限（administrator license）:shield:でインストールを実行すること  
+- PCはWindows7以上のOSであること  
+- ストレージの空容量は1GB以上が望ましい  
+- 一旦インストールしたら、インストール先のディレクトリはなるべく変えない方がよいらしい  
 :arrow_right:`/C:/Program Files/Echoview Software/Echoview <version>.0/Echoview`などになるはず。  
 
 ### 2. はじめてEchoviewを立ち上げるとき
@@ -23,9 +23,9 @@
 
 ### 3. Echoviewの使い方
 1. Dongleキーの入ったUSBメモリをメモリスロットに刺す。  
-1. Echoviewを立ち上げる。
-(:construction:Under construction)
+1. Echoviewを立ち上げる。  
+(:construction:Under construction)  
 
 #### 留意事項
-1. http://www.echoview.comでEchoviewの使い方説明（tutorial）が見られる。  
-1. こまったことがあれば、Echoview helpかtutorialを見よ。  
+- [会社サイト](http://www.echoview.com)でEchoviewの使い方説明（tutorial）が見られる。  
+- こまったことがあれば、Echoview helpかtutorialを見よ。  
