@@ -4,7 +4,7 @@
   - [本家サイト](https://git-scm.com/downloads)から。一緒に`git bash`もダウンロードされるはず。  
   - [この解説サイト](https://eng-entrance.com/git-install)の手順がわかりやすかった。が、情報が少し古いので実際に表示される画面は少し異なっていた。  
 
-2. Gitの初期設定  
+2. Gitの初期設定:construction:  
   - `git bash`を立ち上げる。（検索窓から検索してでてくる？私は出てこなかった:poop:。なので、`C:/Program Files/Git/git-bash.exe`を「管理者として起動」した。）  
   - gitにユーザー名などを登録  
 ```
