@@ -15,12 +15,13 @@
 
 ### 2. はじめてEchoviewを立ち上げるとき
 1. Dongleキーの入ったUSBメモリをメモリスロットに刺す。  
-1. デスクトップに作られたショートカットアイコンを右クリックし、「管理者として実行」:shield:する。  
-1. Privacy and Policyに同意する。  
+1. デスクトップに作られたショートカットアイコンを右クリックし「管理者として実行」:shield:する。  
+1. Popup Windowの内容に同意する。  
 1. Echoviewを閉じる。  
-1. 以降は管理者でなくてもソフトを使用できる。  
-1. Help >> Check for Update で最新版を入手。
-
+（以降は管理者でなくてもソフトを使用できる。）  
+1. 再度Echoviewを立ち上げる。
+1. Help >> Check for Update で最新版を入手。  
+  
 ### 3. Echoviewの使い方
 1. Dongleキーの入ったUSBメモリをメモリスロットに刺す。  
 1. Echoviewを立ち上げる。  
