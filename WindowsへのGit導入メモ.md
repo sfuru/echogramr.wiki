@@ -1,6 +1,5 @@
 手順メモを残していきます。Open @ 2020.4.1 Wed.  
----  
-Windowsにgit環境を導入して整えるのに苦労しておる。(by JK-junkin)  
+... Windowsにgit環境を導入して整えるのに苦労しておる。(by JK-junkin)  
 
 1. Gitのダウンロードとインストール  
   - [本家サイト](https://git-scm.com/downloads)から。一緒に`git bash`もダウンロードされるはず。  
