@@ -8,6 +8,8 @@
   - `git bash`を立ち上げる。（検索窓から検索してでてくる？私は出てこなかった:poop:。なので、`C:/Program Files/Git/git-bash.exe`を「管理者として起動」した。）  
   - gitにユーザー名などを登録  
 ```
-git config --global user.name YOURACCOUNT # 例えばGitHub:octocat:のアカウントとか  
-git config --global user.email YOURAEMAILADDRESS # :octocat:に登録したときのがいいかも  
+git config --global user.name YOURACCOUNT # *1
+git config --global user.email YOURAEMAILADDRESS # *2
 ```
+*1: 例えばGitHub:octocat:のアカウントとか  
+*2: :octocat:に登録したときのがいいかも  
