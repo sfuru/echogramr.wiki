@@ -13,3 +13,6 @@ git config --global user.email YOURAEMAILADDRESS # *2
 ```
 *1: 例えばGitHub:octocat:のアカウントとか  
 *2: :octocat:に登録したときのがいいかも  
+
+3. Visual Studio Code (VSCode) へのgit-bashの連携(VSCodeのターミナルでgit-bashを使う)  
+[このサイト](https://b1tblog.com/2019/09/25/vscode-change-terminal/)を参考にしました。
