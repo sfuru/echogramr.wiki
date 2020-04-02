@@ -25,7 +25,7 @@
 ### 3. Echoviewの使い方
 1. Dongleキーの入ったUSBメモリをメモリスロットに刺す。  
 1. Echoviewを立ち上げる。  
-:arrow_right:[Echoviewノウハウ]():construction:  
+:arrow_right:[Echoviewノウハウ](https://github.com/sfuru/echogramr/wiki/Echoviewノウハウ):construction:  
 
 #### 留意事項
 - [会社サイト](http://www.echoview.com)でEchoviewの使い方説明（tutorial）が見られる。  
